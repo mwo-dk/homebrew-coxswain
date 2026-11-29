@@ -5,23 +5,23 @@ class Coxswain < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mwo-dk/coxswain/releases/download/v2.37.1/coxswain-terminal-v2.37.1-aarch64-apple-darwin.tar.gz"
-      sha256 "7c88157be1254c02a263df7e24077d127bf265380f30a674e0c9f3d5b547c9cc"
+      url "https://github.com/mwo-dk/coxswain/releases/download/v2.38.0/coxswain-terminal-v2.38.0-aarch64-apple-darwin.tar.gz"
+      sha256 "bcf7de31b3dee830f5a9771c4c75e7953c891e181711981f1158a8bffd6df910"
     end
     on_intel do
-      url "https://github.com/mwo-dk/coxswain/releases/download/v2.37.1/coxswain-terminal-v2.37.1-x86_64-apple-darwin.tar.gz"
-      sha256 "edb4feeeb9059b7db72cda320cc3ea113b203dab043831e387e0c70e3c5952b7"
+      url "https://github.com/mwo-dk/coxswain/releases/download/v2.38.0/coxswain-terminal-v2.38.0-x86_64-apple-darwin.tar.gz"
+      sha256 "00377abd279974c0d3b18b732013f4c20925ce955b839706d2aa02633bc54b89"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mwo-dk/coxswain/releases/download/v2.37.1/coxswain-terminal-v2.37.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "73e6d1b644ec087484796d94295098e6d64d35b2b2ea40dee026c07d70fbe7f6"
+      url "https://github.com/mwo-dk/coxswain/releases/download/v2.38.0/coxswain-terminal-v2.38.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "a76818aed8ef61dd03772914e66ca9fc878e49975677c03c844b1aa9015f1e6c"
     end
     on_intel do
-      url "https://github.com/mwo-dk/coxswain/releases/download/v2.37.1/coxswain-terminal-v2.37.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e6ec6fc92552439fb181a0568c385413c34e6d04c7fa658ca297e68388759a2a"
+      url "https://github.com/mwo-dk/coxswain/releases/download/v2.38.0/coxswain-terminal-v2.38.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "cbc500cdd3ef427d55f8b5a179313a61bcf377c98047015e086ba64314d92e71"
     end
   end
 
