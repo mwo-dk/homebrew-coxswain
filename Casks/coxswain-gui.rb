@@ -1,8 +1,8 @@
 cask "coxswain-gui" do
-  version "2.39.0"
-  sha256 arm:          "85463f970b3d22886bbba24b30aba577fff9323b6f796d9584d916c089125079",
-         intel:        "dcb513908cce57ec402554ae3e5322d6f65a6f7a0e2646c62c59ffcbb569aea3",
-         x86_64_linux: "89a53dea732eee408479b56c6d561d0de27bcbd3afadc44ba0dae6c0c91c8464"
+  version "2.40.0"
+  sha256 arm:          "36295da08eafa511126f7a9c3fd6a6828b806b6e33102090d07fecef6fbe45b7",
+         intel:        "9b3b86c9223641fa1b15b79e924257b794e8aba6f023776fab5bed9593064c9c",
+         x86_64_linux: "e191c65ace107bf4f80b7bdcb94865e4e477aa52ebbe1a9196e0e3cca3117168"
 
   on_macos do
     arch arm: "aarch64", intel: "x64"
